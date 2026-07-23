@@ -1,0 +1,19 @@
+# Secrets — NEVER commit
+.secrets/
+
+# Runtime state & logs
+state/
+logs/
+
+# uv / venv
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# OS / editor
+.DS_Store
+*.swp
